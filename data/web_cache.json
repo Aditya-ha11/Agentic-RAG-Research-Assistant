@@ -1,0 +1,27 @@
+[
+  {
+    "title": "EU AI Act Enforcement Timeline 2026 (European Commission Summary)",
+    "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai",
+    "snippet": "The majority of rules under the EU AI Act, including requirements for high-risk AI systems covering logging, traceability, human oversight, and risk management, become fully applicable on August 2, 2026. Prohibited AI practices took effect earlier on February 2, 2025, and GPAI model obligations took effect on August 2, 2025."
+  },
+  {
+    "title": "2026 B2B SaaS Benchmark Report: Net Dollar Retention & Gross Margin",
+    "url": "https://benchmarkit.example.com/2026-b2b-saas-metrics",
+    "snippet": "Across growth-stage B2B infrastructure SaaS companies ($20M-$100M ARR) in 2026, median net dollar retention (NDR) is 110% (top quartile is 120%+), median gross margin is 75%, and average annual churn is 6.8%."
+  },
+  {
+    "title": "Vector Database Competitor Pricing Comparison 2026",
+    "url": "https://cloudbenchmarks.example.org/vector-db-pricing-2026",
+    "snippet": "In 2026, Pinecone Enterprise averages $0.33/GB-month storage plus read/write unit fees ($2,100-$6,500/month typical mid-enterprise spend). Qdrant Cloud Enterprise clusters start near $1,400/month for HA configurations. Self-hosted Weaviate reduces infra bills by 30% but adds 0.5-1.0 FTE DevOps overhead."
+  },
+  {
+    "title": "Cloud H100 GPU Pricing Index (Q3 2026)",
+    "url": "https://gpumarket.example.io/h100-pricing-q3-2026",
+    "snippet": "On-demand NVIDIA H100 80GB SXM pricing across major clouds averaged $2.85 per GPU-hour in Q3 2026, down 19% year-over-year, while 1-year reserved instances averaged $2.10 per GPU-hour."
+  },
+  {
+    "title": "NIST AI Risk Management Framework (AI RMF) Updates for Agentic Systems",
+    "url": "https://www.nist.gov/itl/ai-risk-management-framework",
+    "snippet": "NIST recommends bounded autonomy for agentic AI systems: enforce explicit maximum step limits, tool-level permission boundaries, cost/rate caps, structured audit trails, and independent evidence grounding checks prior to final output generation."
+  }
+]

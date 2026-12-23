@@ -1,0 +1,24 @@
+# Core Agentic RAG stack (Project 07)
+langgraph>=0.2.50
+langchain-core>=0.3.20
+pydantic>=2.7.0
+python-dotenv>=1.0.1
+
+# LLM providers (optional at runtime; offline demo mode works without keys)
+langchain-google-genai>=2.0.0
+openai>=1.55.0
+anthropic>=0.40.0
+langchain-openai>=0.2.8
+langchain-anthropic>=0.3.0
+
+# Vector DB & web search
+chromadb>=0.5.20
+tavily-python>=0.5.0
+
+# UI & utilities
+streamlit>=1.40.0
+pandas>=2.2.0
+pypdf>=5.0.0
+
+# Testing
+pytest>=8.3.0

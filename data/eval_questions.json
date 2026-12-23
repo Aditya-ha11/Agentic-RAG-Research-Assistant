@@ -1,0 +1,98 @@
+[
+  {
+    "id": "E01",
+    "question": "What encryption standards does NovaCloud use in transit and at rest?",
+    "category": "single_hop_doc",
+    "expected_sources": ["documents"],
+    "expected_keywords": ["TLS 1.3", "AES-256-GCM"],
+    "notes": "Simple document lookup; single-pass RAG handles this cheaply."
+  },
+  {
+    "id": "E02",
+    "question": "What was the root cause of incident INC-2026-041 and how fast was the initial alert sent?",
+    "category": "single_hop_doc",
+    "expected_sources": ["documents"],
+    "expected_keywords": ["cache stampede", "28 minutes", "Redis"],
+    "notes": "Single-hop lookup from the Q2 postmortem."
+  },
+  {
+    "id": "E03",
+    "question": "What is NovaCloud's Q3 2026 revenue, gross margin, and NDR?",
+    "category": "db_only",
+    "expected_sources": ["database"],
+    "expected_keywords": ["11.4", "76.1", "124.5"],
+    "notes": "Requires querying quarterly_metrics in SQLite."
+  },
+  {
+    "id": "E04",
+    "question": "Which Enterprise customers are in us-east-1 and what is their total MRR?",
+    "category": "db_only",
+    "expected_sources": ["database"],
+    "expected_keywords": ["Meridian Bank", "Helios Health", "Cobalt FinTech", "105000"],
+    "notes": "Requires SQL aggregation over customers."
+  },
+  {
+    "id": "E05",
+    "question": "When do the main EU AI Act rules for high-risk AI systems become fully applicable?",
+    "category": "web_only",
+    "expected_sources": ["web"],
+    "expected_keywords": ["August 2, 2026"],
+    "notes": "External regulatory date from web search."
+  },
+  {
+    "id": "E06",
+    "question": "Which SaaS benchmark shows median NDR in 2026 and how does NovaCloud's Q3 2026 NDR compare?",
+    "category": "multi_hop",
+    "expected_sources": ["database", "web"],
+    "expected_keywords": ["110", "124.5"],
+    "notes": "Combines internal quarterly_metrics DB with external 2026 B2B SaaS benchmark."
+  },
+  {
+    "id": "E07",
+    "question": "Which customers were likely impacted by INC-2026-041, what SLA credit percentage applies, and what is their combined credit exposure?",
+    "category": "multi_hop",
+    "expected_sources": ["documents", "database"],
+    "expected_keywords": ["10%", "Meridian Bank", "Helios Health", "Cobalt FinTech", "10500"],
+    "notes": "Postmortem says SEV-1 in us-east-1 VectorCore qualifies for 10% credit; DB gives affected MRR ($105,000 -> $10,500)."
+  },
+  {
+    "id": "E08",
+    "question": "How does NovaCloud's VectorCore base monthly price compare against Qdrant Cloud Enterprise and Pinecone Enterprise?",
+    "category": "multi_hop",
+    "expected_sources": ["database", "web"],
+    "expected_keywords": ["1800", "1,400", "2,100"],
+    "notes": "Joins internal products table price with external competitor pricing."
+  },
+  {
+    "id": "E09",
+    "question": "Is NovaCloud meeting its 2026 roadmap NDR and gross margin targets as of Q3 2026?",
+    "category": "multi_hop",
+    "expected_sources": ["documents", "database"],
+    "expected_keywords": ["122%", "74%", "124.5", "76.1"],
+    "notes": "Roadmap doc holds targets; SQLite holds actual Q3 2026 metrics."
+  },
+  {
+    "id": "E10",
+    "question": "What EU AI Act controls is NovaCloud building in AgentGuard, and when do high-risk EU AI Act obligations take effect?",
+    "category": "multi_hop",
+    "expected_sources": ["documents", "web"],
+    "expected_keywords": ["AgentGuard", "audit", "August 2, 2026"],
+    "notes": "Joins compliance policy doc with web enforcement timeline."
+  },
+  {
+    "id": "E11",
+    "question": "What GPU pricing trend did the market show in Q3 2026, and what hardware does NovaCloud use for inference?",
+    "category": "multi_hop",
+    "expected_sources": ["documents", "web"],
+    "expected_keywords": ["H100", "2.85", "FP8"],
+    "notes": "Architecture doc gives H100 FP8 specs; web search gives Q3 2026 spot/on-demand benchmark."
+  },
+  {
+    "id": "E12",
+    "question": "Compare NovaCloud's Q2 and Q3 2026 GPU cost per 1M tokens against the NIST recommendations for bounded agentic AI and our AgentGuard product.",
+    "category": "multi_hop",
+    "expected_sources": ["documents", "database", "web"],
+    "expected_keywords": ["0.36", "0.32", "AgentGuard", "step"],
+    "notes": "Three-source synthesis: docs + DB + web."
+  }
+]
